@@ -1,5 +1,7 @@
 # Magic Mirror 2 Module: Clear Skys
 
+![example image](https://gitlab.com/croxis/mmm-clear-skys/-/raw/master/example.png)
+
 A very simple module that pulls sky clarity forcasts from cleardarksky.com for astronomical viewing clarity. The data originates from the Canadian Weather services, so locations are only provided for North America.
 
 ## Getting the forcast
