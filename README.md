@@ -1,3 +1,6 @@
+# Magic Mirror 2 Module for displaying info from ClearOutside service.
+Reusing code from other MMM module Clear Skys. The rest of the info is original description gfrom Clear Skys Module.
+
 # Magic Mirror 2 Module: Clear Skys
 
 ![example image](https://gitlab.com/croxis/mmm-clear-skys/-/raw/master/example.png)
